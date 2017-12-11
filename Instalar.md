@@ -1,5 +1,3 @@
-Instalação
-
 # Raspberry Pi
 1. Inicie inserindo a imagem no Cartão SD do Raspberry Pi:
  - Baixe a versão mais recente do Raspbian via raspberrypi.org. Use os métodos recomendados para a gravação da imagem
