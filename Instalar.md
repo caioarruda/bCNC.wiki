@@ -24,8 +24,12 @@ os comandos devem ser executados no terminal com usuario "pi" e na ordem a segui
         cd bCNC
 ```
 3. Configurando o Joystick:
- - Execute no terminal, pressione os botões no controle e verifique se há resposta na tela: 
+ - Execute no terminal e veja o menu: 
 ```
- 	sudo xboxdrv --detach-kernel-driver
+ 	sudo ./configJoy
 ```
- - Chegou a hora de configurar os botões para cada ação no sistema, execute o seguinte código no terminal:
+4. Executando o bCNC:
+ - Execute no terminal:
+```
+ 	sudo ./bCNC
+```
