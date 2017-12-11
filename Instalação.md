@@ -16,6 +16,7 @@ os comandos devem ser executados no terminal com usuario "pi" e na ordem a segui
  - 2º - Instalar dependências:
 ```
  	sudo apt-get install git python-pip xboxdrv
+        pip install pygame --user
 ```
  - 3º - Baixar o bCNC:
 ```
