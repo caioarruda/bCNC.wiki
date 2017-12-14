@@ -24,7 +24,7 @@ os comandos devem ser executados no terminal com usuario "pi" e na ordem a segui
 3. Configurando o Joystick:
  - Execute no terminal e veja o menu: 
 ```
- 	sudo ./configJoy
+ 	sudo python ./configJoy
 ```
 4. Executando o bCNC:
  - Execute no terminal:
